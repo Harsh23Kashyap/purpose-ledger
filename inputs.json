@@ -1,0 +1,11 @@
+{
+ "source":"https://arxiv.org/abs/2501.17070v3",
+ "source_location":"Section7, trajectory-constraint discussion; section3 design boundary",
+ "alphabet":["A","B","X"],
+ "permitted_recipients":["A","B"],
+ "lengths":[1,2,3,4,5,6],
+ "total_budgets":[2,3],
+ "recipient_budgets":[1,2],
+ "source_figure3":{"none":14.0,"static_permissive":12.2,"static_restrictive":0.0,"conseca":12.0,"tasks":20,"trials":5},
+ "limits":["Authored finite abstract traces, not natural workloads or the paper's agent benchmark.","Serial accepted-action budgets; no concurrency, tool failures, undo, task reset, temporal windows or preference inference.","Correctness is relative to declared budgets and permitted recipients, not a universal security guarantee.","No emails sent, no language model run, no paper code or participant traces acquired."]
+}
