@@ -9,6 +9,7 @@
   "FINDINGS.md": "983ba87f4defe5bf97a547420338df211b38d852652f74c9006c3d818d430fa3",
   "DESIGN.md": "0dca758d2b41089cd6b5251454f84c4ed9a2af0f4862af2a7599b9669e243a74",
   "READING.md": "01b020f25dfcc6c33ae02d930a18f64c08e5b51880e709bca06d37843a5f2d42",
+  "wait_for_artifact.py": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b",
   "PROTOCOL.md": "f6caf7cdb1e895b4ab249763766ba8e07e85a21a12034dfaba2525e916d26877",
   "website/study.json": "bcac33d01fae212a53cf1cfaa5c7f8f21b358e9235c12f3f72a46e480d279006",
   "website/index.html": "ec62b359aa2c770139bac75bb8c2f19f8875fe106f2d1bd105d4d9e58ac9d697",
@@ -17,5 +18,5 @@
   "website/app.js": "77a0d117ff603bd81cb1864a8a39837e0f50e906cd820a326386e95c346bf609",
   "results/study.json": "bcac33d01fae212a53cf1cfaa5c7f8f21b358e9235c12f3f72a46e480d279006",
   "results/independent-check.json": "43567adc7bb40c91fba0f46c9ee4202712232771ebe843d0e1547858b0333f82",
-  ".github/workflows/pages.yml": "84abc26671bf65923eb0ba52ed5449c129b4a284169d9e0419eaca59281989c6"
+  ".github/workflows/pages.yml": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65"
 }
