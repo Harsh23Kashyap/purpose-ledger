@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "cases": 4368,
+  "rules_per_case": 4,
+  "offline_control": "Independent reachable-state dynamic program",
+  "rejected_mutations": [
+    "decision",
+    "missing-trace",
+    "denominator"
+  ],
+  "scope": "Separate same-author implementation, not external review"
+}
